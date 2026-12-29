@@ -1,0 +1,11 @@
+{
+  "name": "soundloft-page-tests",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Helpers for testing Soundloft without a browser",
+  "dependencies": {
+    "@napi-rs/canvas": "^1.2.1",
+    "jsdom": "^31.3.0",
+    "node-web-audio-api": "^2.3.0"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "soundloft",
+  "private": true,
+  "version": "0.1.0",
+  "description": "A sound studio in the browser: make sounds, place them, make them react, make music.",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node test/all.js",
+    "check": "node tools/check.js",
+    "build": "node tools/build.js"
+  }
+}
